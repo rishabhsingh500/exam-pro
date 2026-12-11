@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Profile | ExamPro AKG</title>
+    <link href="assets/icons/all.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="theme.css">
+    <script src="assets/charts/chart.umd.js"></script>
+    <style>
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0
+        }
+
+        :root {
+            --primary: #6c63ff;
+            --primary-dark: #4f46e5;
+            --secondary: #06b6d4;
+            --accent: #f59e0b;
+            --success: #10b981;
+            --danger: #ef4444;
+            --bg: var(--bg-main, #0f0f23);
+            --glass: rgba(255, 255, 255, 0.06);
+            --glass-border: rgba(255, 255, 255, 0.12);
+            --text: var(--text-main, #e2e8f0);
+            --text-muted: #94a3b8;
+            --radius: 16px;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0f0f23;
+            color: #e2e8f0;
+            min-height: 100vh;
+            padding: 24px;
+        }
+
+        .bg-glow {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            background: radial-gradient(ellipse at top left, rgba(108, 99, 255, .15) 0%, transparent 50%);
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .page-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 28px;
+        }
+
+        .back-btn {
+            width: 42px;
+            height: 42px;
+            border-radius: 12px;
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            color: var(--text-muted);
+            text-decoration: none;
+            transition: all .25s;
+        }
+
+        .back-btn:hover {
+            background: rgba(255, 255, 255, .1);
+            color: var(--text);
+        }
+
+        /* Profile Hero */
+        .profile-hero {
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            padding: 36px;
+            margin-bottom: 24px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .profile-hero::before {
+            content: '';
+            position: absolute;
+            top: -80px;
+            right: -80px;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(108, 99, 255, .2) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .profile-top {
+            display: flex;
+            align-items: flex-start;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        .avatar-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .avatar-wrap {
+            width: 100px;
+            height: 100px;
+            border-radius: 24px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+            color: #fff;
+            overflow: hidden;
+            position: relative;
+            cursor: pointer;
+            box-shadow: 0 12px 30px rgba(108, 99, 255, .4);
+        }
+
+        .avatar-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .avatar-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, .5);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            color: #fff;
+        }
+
+        .avatar-wrap:hover .avatar-overlay {
+            display: flex;
+        }
+
+        .change-photo-btn {
+            font-size: 12px;
+            color: var(--primary);
+            cursor: pointer;
+            font-weight: 500;
+        }
+
+        .profile-info {
+            flex: 1;
+        }
+
+        .profile-name {
+            font-size: 24px;
+            font-weight: 800;
+            margin-bottom: 4px;
+        }
+
+        .profile-reg {
+            font-size: 14px;
+            color: var(--text-muted);
+            margin-bottom: 12px;
+        }
+
+        .profile-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .chip {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 500;
+            background: rgba(255, 255, 255, .07);
+            color: var(--text-muted);
+            border: 1px solid rgba(255, 255, 255, .08);
+        }
+
+        .chip i {
+            font-size: 11px;
+            color: var(--primary);
+        }
+
+        .profile-actions {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border-radius: 12px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            border: none;
+            font-family: 'Inter', sans-serif;
+            transition: all .3s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: #fff;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(108, 99, 255, .4);
+        }
+
+        .btn-outline {
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            color: var(--text);
+        }
+
+        .btn-danger {
+            background: rgba(239, 68, 68, .15);
+            border: 1px solid rgba(239, 68, 68, .3);
+            color: var(--danger);
+        }
+
+        /* Edit Form */
+        #editSection {
+            display: none;
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius);
+            padding: 24px;
+            margin-bottom: 24px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .form-group.full {
+            grid-column: 1/-1;
+        }
+
+        label {
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: .5px;
+        }
+
+        .input-wrap {
+            position: relative;
+        }
+
+        .input-wrap i {
+            position: absolute;
+            left: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-muted);
+            font-size: 13px;
+        }
+
+        .input-wrap input,
+        .input-wrap select {
+            width: 100%;
+            padding: 11px 12px 11px 36px;
+            background: rgba(255, 255, 255, .07);
+            border: 1px solid rgba(255, 255, 255, .1);
+            border-radius: 10px;
+            color: var(--text);
+            font-size: 13px;
+            font-family: 'Inter', sans-serif;
+            transition: all .3s;
+            outline: none;
+        }
+
+        .input-wrap input:focus,
+        .input-wrap select:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(108, 99, 255, .2);
+        }
+
+        .input-wrap select option {
+            background: #1a1a3e;
+        }
+
+        /* Stats */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .stat-card {
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius);
+            padding: 16px;
+            text-align: center;
+        }
+
+        .stat-val {
+            font-size: 24px;
+            font-weight: 800;
+        }
+
+        .stat-lbl {
+            font-size: 11px;
+            color: var(--text-muted);
+            margin-top: 4px;
+        }
+
+        /* Chart */
+        .chart-card {
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius);
+            padding: 20px;
+            margin-bottom: 24px;
+        }
+
+        .chart-title {
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        .chart-wrap {
+            position: relative;
+            height: 200px;
+        }
+
+        /* Upload progress */
+        .upload-progress {
+            display: none;
+            background: rgba(255, 255, 255, .05);
+            border-radius: 8px;
+            height: 6px;
+            margin-top: 8px;
+            overflow: hidden;
+        }
+
+        .upload-bar {
+            height: 100%;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            width: 0%;
+            transition: width .3s;
+        }
+
+        .spinner-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(15, 15, 35, .95);
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .spinner-big {
+            width: 52px;
+            height: 52px;
+            border: 4px solid rgba(108, 99, 255, .3);
+            border-top-color: var(--primary);
+            border-radius: 50%;
+            animation: spin .8s linear infinite;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg)
+            }
+        }
+
+        .toast-container {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 9999;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .toast {
+            padding: 12px 18px;
+            border-radius: 12px;
+            font-size: 13px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            animation: toastIn .3s ease;
+            max-width: 300px;
+        }
+
+        .toast.success {
+            background: rgba(16, 185, 129, .9);
+            color: #fff;
+        }
+
+        .toast.error {
+            background: rgba(239, 68, 68, .9);
+            color: #fff;
+        }
+
+        .toast.info {
+            background: rgba(108, 99, 255, .9);
+            color: #fff;
+        }
+
+        @keyframes toastIn {
+            from {
+                transform: translateX(100%);
+                opacity: 0
+            }
+
+            to {
+                transform: translateX(0);
+                opacity: 1
+            }
+        }
+
+        footer {
+            text-align: center;
+            padding: 24px;
+            color: var(--text-muted);
+            font-size: 13px;
+            border-top: 1px solid var(--glass-border);
+        }
+
+        footer a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        @media(max-width:640px) {
+            .page-header > div { min-width: 0; flex: 1; }
+            .page-header img { max-width: 90px; object-fit: contain; }
+            .back-btn { flex-shrink: 0; }
+            .profile-hero { padding: 20px; }
+            .profile-info { min-width: 0; max-width: 100%; }
+            .profile-name, .profile-reg, .chip { overflow-wrap: anywhere; }
+            canvas { max-width: 100%; }
+            .stats-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .form-group.full {
+                grid-column: auto;
+            }
+
+            body {
+                padding: 14px;
+            }
+
+            .profile-top {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            .profile-chips {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="bg-glow"></div>
+
+    <div class="spinner-overlay" id="loader">
+        <div class="spinner-big"></div>
+        <p style="color:var(--text-muted);font-size:14px">Loading Profile...</p>
+    </div>
+
+    <div class="container">
+        <div class="page-header">
+            <a class="back-btn" href="dashboard.html"><i class="fas fa-arrow-left"></i></a>
+            <div style="display: flex; align-items: center; gap: 10px;">
+                <img src="AKG_logo.png" alt="DSU Logo" style="height: 35px; width: auto;">
+                <div>
+                    <div style="font-size:20px;font-weight:800">My Profile</div>
+                    <div style="color:var(--text-muted);font-size:13px">Manage your account</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Profile Hero -->
+        <div class="profile-hero">
+            <div class="profile-top">
+                <div class="avatar-section">
+                    <div class="avatar-wrap" onclick="triggerUpload()">
+                        <div id="avatarContent"><i class="fas fa-user"></i></div>
+                        <div class="avatar-overlay"><i class="fas fa-camera"></i></div>
+                    </div>
+                    <span class="change-photo-btn" onclick="triggerUpload()"><i class="fas fa-camera"></i> Change
+                        Photo</span>
+                    <input type="file" id="photoInput" accept="image/*" style="display:none"
+                        onchange="uploadPhoto(this)" />
+                    <div class="upload-progress" id="uploadProgress">
+                        <div class="upload-bar" id="uploadBar"></div>
+                    </div>
+                </div>
+                <div class="profile-info">
+                    <div class="profile-name" id="profileName">Loading...</div>
+                    <div class="profile-reg" id="profileReg">Reg No: -</div>
+                    <div class="profile-chips" id="profileChips"></div>
+                    <div class="profile-actions">
+                        <button class="btn btn-primary" onclick="toggleEdit()"><i class="fas fa-edit"></i> Edit
+                            Profile</button>
+                        <button class="btn btn-outline" onclick="window.location.href='result.html'"><i
+                                class="fas fa-chart-bar"></i> Results</button>
+                        <button class="btn btn-danger" onclick="handleLogout()"><i class="fas fa-sign-out-alt"></i>
+                            Logout</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Edit Section -->
+        <div id="editSection">
+            <h3 style="font-size:15px;font-weight:700;margin-bottom:20px"><i class="fas fa-edit"
+                    style="color:var(--primary)"></i> Edit Profile</h3>
+            <div class="form-grid">
+                <div class="form-group full">
+                    <label>Full Name</label>
+                    <div class="input-wrap"><i class="fas fa-user"></i><input type="text" id="editName"
+                            placeholder="Full Name" /></div>
+                </div>
+                <div class="form-group">
+                    <label>College</label>
+                    <div class="input-wrap"><i class="fas fa-university"></i><input type="text" id="editCollege"
+                            placeholder="College Name" /></div>
+                </div>
+<div class="form-group"><label>Course</label><div class="input-wrap"><i class="fas fa-graduation-cap"></i><select id="editCourse" disabled title="An administrator can update your course"><option value="">Select Course</option><option>BTech</option><option>MTech</option><option>BCA</option><option>MCA</option><option>BSc CS</option><option>BSc IT</option><option>BBA</option><option>BCom</option><option>MBA</option><option>Other</option></select></div></div>
+                <div class="form-group">
+                    <label>Branch</label>
+                    <div class="input-wrap">
+                        <i class="fas fa-code-branch"></i>
+                        <select id="editBranch" disabled title="An administrator can update your branch"><option value="">Select Branch</option><option>CSE</option><option>IT</option><option>ECE</option><option>EEE</option><option>ME</option><option>CE</option><option>Other</option></select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Department</label>
+                    <div class="input-wrap"><i class="fas fa-building"></i><input type="text" id="editDept"
+                            placeholder="Department" /></div>
+                </div>
+                <div class="form-group">
+                    <label>Section</label>
+                    <div class="input-wrap">
+                        <i class="fas fa-users"></i>
+                        <select id="editSection2">
+                            <option value="">Select</option>
+                            <option>A</option>
+                            <option>B</option>
+                            <option>C</option>
+                            <option>D</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Register Number</label>
+                    <div class="input-wrap"><i class="fas fa-id-card"></i><input type="text" id="editRegNo"
+                            placeholder="Register Number" /></div>
+                </div>
+            </div>
+            <div style="display:flex;gap:10px;margin-top:20px;flex-wrap:wrap;">
+                <button class="btn btn-primary" onclick="saveProfile()"><i class="fas fa-save"></i> Save
+                    Changes</button>
+                <button class="btn btn-outline" onclick="toggleEdit()">Cancel</button>
+            </div>
+        </div>
+
+        <!-- Stats -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-val" id="sTests">-</div>
+                <div class="stat-lbl">Tests Taken</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-val" style="color:var(--success)" id="sPassed">-</div>
+                <div class="stat-lbl">Passed</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-val" style="color:var(--danger)" id="sFailed">-</div>
+                <div class="stat-lbl">Failed</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-val" style="color:var(--accent)" id="sAvg">-</div>
+                <div class="stat-lbl">Avg Score</div>
+            </div>
+        </div>
+
+        <!-- Performance Chart -->
+        <div class="chart-card">
+            <div class="chart-title"><i class="fas fa-chart-bar" style="color:var(--primary)"></i> Performance Analysis
+            </div>
+            <div class="chart-wrap"><canvas id="perfChart"></canvas></div>
+        </div>
+
+        <footer>Developed by <a href="about.html">ExamPro AKG Research Team</a></footer>
+    </div>
+
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="api.js"></script>
+    <script type="module">
+        import { initializeApp } from "./local-data.js";
+        import { getAuth, onAuthStateChanged, signOut } from "./local-data.js";
+        import { getFirestore, doc, getDoc, updateDoc, collection, query, where, onSnapshot } from "./local-data.js";
+
+        const firebaseConfig = {}; // Local Python backend
+        // Cloudinary config
+         
+         
+
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+        const db = getFirestore(app);
+        let currentUser = null;
+        let studentData = {};
+
+        onAuthStateChanged(auth, async (user) => {
+            if (!user) { window.location.href = 'login.html'; return; }
+            currentUser = user;
+            await loadProfile(user);
+        });
+
+        async function loadProfile(user) {
+            try {
+                const snap = await getDoc(doc(db, 'students', user.uid));
+                if (snap.exists()) {
+                    studentData = snap.data();
+                    renderProfile(studentData);
+                }
+
+                // Realtime results
+                const q = query(collection(db, 'results'), where('studentId', '==', user.uid));
+                onSnapshot(q, (snap) => {
+                    const results = snap.docs.map(d => d.data());
+                    updateResultStats(results);
+                    renderProfileChart(results);
+                });
+
+                document.getElementById('loader').style.display = 'none';
+            } catch (err) {
+                document.getElementById('loader').style.display = 'none';
+                showToast('Error loading profile', 'error');
+            }
+        }
+
+        function renderProfile(data) {
+            document.getElementById('profileName').textContent = data.name || 'Student';
+            document.getElementById('profileReg').textContent = `Reg No: ${data.registerNumber || '-'}`;
+
+            const chips = [
+                data.college && `<div class="chip"><i class="fas fa-university"></i> ${data.college}</div>`,
+                data.course && `<div class="chip">${data.course}</div>`,
+                data.branch && `<div class="chip"><i class="fas fa-code-branch"></i> ${data.branch}</div>`,
+                data.department && `<div class="chip"><i class="fas fa-building"></i> ${data.department}</div>`,
+                data.section && `<div class="chip"><i class="fas fa-users"></i> Section ${data.section}</div>`,
+                data.year && `<div class="chip"><i class="fas fa-calendar"></i> ${data.year}</div>`,
+                data.email && `<div class="chip"><i class="fas fa-envelope"></i> ${data.email}</div>`,
+            ].filter(Boolean);
+            document.getElementById('profileChips').innerHTML = chips.join('');
+
+            if (data.photoURL) {
+                document.getElementById('avatarContent').innerHTML = `<img src="${data.photoURL}" alt="Avatar">`;
+            }
+
+            // Pre-fill edit form
+            document.getElementById('editName').value = data.name || '';
+            document.getElementById('editCollege').value = data.college || '';
+            for (const [id, value] of [['editBranch', data.branch], ['editCourse', data.course]]) {
+                const select = document.getElementById(id);
+                if (value && !Array.from(select.options).some(o => o.value === value)) select.add(new Option(value, value));
+                select.value = value || '';
+            }
+            document.getElementById('editDept').value = data.department || '';
+            document.getElementById('editSection2').value = data.section || '';
+            document.getElementById('editRegNo').value = data.registerNumber || '';
+        }
+
+        function updateResultStats(results) {
+            const pass = results.filter(r => (r.percentage || 0) >= 60).length;
+            const fail = results.length - pass;
+            const avg = results.length > 0 ? Math.round(results.reduce((s, r) => s + (r.percentage || 0), 0) / results.length) : 0;
+            document.getElementById('sTests').textContent = results.length;
+            document.getElementById('sPassed').textContent = pass;
+            document.getElementById('sFailed').textContent = fail;
+            document.getElementById('sAvg').textContent = avg + '%';
+        }
+
+        function renderProfileChart(results) {
+            const sorted = [...results].sort((a, b) => (a.submittedAt?.seconds || 0) - (b.submittedAt?.seconds || 0));
+            const ctx = document.getElementById('perfChart').getContext('2d');
+            ExamChart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: sorted.map(r => r.testTitle || 'Test'),
+                    datasets: [{
+                        label: 'Score %',
+                        data: sorted.map(r => r.percentage || 0),
+                        backgroundColor: sorted.map(r => (r.percentage || 0) >= 60 ? 'rgba(16,185,129,.7)' : 'rgba(239,68,68,.7)'),
+                        borderRadius: 8, borderSkipped: false
+                    }]
+                },
+                options: {
+                    responsive: true, maintainAspectRatio: false,
+                    plugins: { legend: { display: false } },
+                    scales: {
+                        x: { ticks: { color: '#94a3b8', font: { size: 10 } }, grid: { display: false } },
+                        y: { ticks: { color: '#94a3b8', font: { size: 10 } }, grid: { color: 'rgba(255,255,255,.05)' }, min: 0, max: 100 }
+                    }
+                }
+            });
+        }
+
+        window.toggleEdit = function () {
+            const el = document.getElementById('editSection');
+            el.style.display = el.style.display === 'none' || !el.style.display ? 'block' : 'none';
+        };
+
+        window.saveProfile = async function () {
+            const updates = {
+                name: document.getElementById('editName').value.trim(),
+                college: document.getElementById('editCollege').value.trim(),
+                ...(document.getElementById('editCourse').value ? {course: document.getElementById('editCourse').value} : {}),
+                branch: document.getElementById('editBranch').value,
+                department: document.getElementById('editDept').value.trim(),
+                section: document.getElementById('editSection2').value,
+                registerNumber: document.getElementById('editRegNo').value.trim()
+            };
+            try {
+                await updateDoc(doc(db, 'students', currentUser.uid), updates);
+                Object.assign(studentData, updates);
+                renderProfile(studentData);
+                document.getElementById('editSection').style.display = 'none';
+                showToast('Profile updated successfully!', 'success');
+            } catch (err) {
+                showToast('Error saving profile.', 'error');
+            }
+        };
+
+        const privacyButton = document.createElement('button');
+        privacyButton.type = 'button'; privacyButton.className = 'btn-outline';
+        privacyButton.textContent = 'Delete my face template';
+        privacyButton.onclick = async () => {
+            const response = await ExamAPI.request('/api/biometrics/delete', {});
+            showToast(response.success ? 'Face template deleted.' : response.error, response.success ? 'success' : 'error');
+        };
+        document.getElementById('profileChips').after(privacyButton);
+        window.triggerUpload = function () { document.getElementById('photoInput').click(); };
+
+        window.uploadPhoto = async function (input) {
+            input.value = '';
+            showToast('Photo uploads are currently unavailable. No image was uploaded.', 'info');
+        };
+
+        window.handleLogout = async function() {
+            try {
+                await signOut(auth);
+                window.location.href = 'login.html';
+            } catch(err) {
+                showToast('Logout failed', 'error');
+            }
+        };
+    </script>
+
+    <script>
+        document.addEventListener('contextmenu', e => e.preventDefault());
+        document.addEventListener('keydown', e => {
+            if (e.key === 'F12') { e.preventDefault(); return false; }
+            if (e.ctrlKey && e.shiftKey && ['I', 'J', 'C'].includes(e.key)) { e.preventDefault(); return false; }
+            if (e.ctrlKey && e.key === 'U') { e.preventDefault(); return false; }
+        });
+
+        function showToast(msg, type = 'info') {
+            const container = document.getElementById('toastContainer');
+            const toast = document.createElement('div');
+            toast.className = `toast ${type}`;
+            const icons = { success: 'fa-check-circle', error: 'fa-times-circle', info: 'fa-info-circle' };
+            toast.innerHTML = `<i class="fas ${icons[type]}"></i> ${msg}`;
+            container.appendChild(toast);
+            setTimeout(() => toast.remove(), 3500);
+        }
+        window.showToast = showToast;
+    </script>
+</body>
+</html>

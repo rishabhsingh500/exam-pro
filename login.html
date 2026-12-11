@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | ExamPro AKG</title>
+    <link href="assets/icons/all.min.css" rel="stylesheet" />
+    <style>
+        :root {
+            --primary: #00a6a0; /* Cyan */
+            --secondary: #005a8d; /* AKG Blue */
+            --accent: #f05a5b; /* Coral */
+            --text-dark: #333333;
+            --text-light: #666666;
+            --bg-gray: #f8f9fa;
+            --white: #ffffff;
+            --border: #dddddd;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg-gray);
+            color: var(--text-dark);
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .login-wrapper {
+            display: flex;
+            height: 100vh;
+            width: 100vw;
+        }
+
+        /* Left Side - Hero */
+.hero-side {
+    flex: 1.4;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    overflow: hidden;
+}
+
+.hero-side::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url('AKG_front.png') center/cover no-repeat;
+    filter: brightness(1.25) contrast(1.1) saturate(1.1);
+    z-index: 0;
+}
+
+.hero-side > * {
+    position: relative;
+    z-index: 1;
+}
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            padding: 60px 10%;
+        }
+
+        .hero-logo-row {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 50px;
+        }
+
+        .hero-logo-row img {
+            width: 80px;
+            height: auto;
+            background: white;
+            padding: 10px;
+            border-radius: 50%;
+        }
+
+        .hero-logo-row h1 {
+            color: white;
+            font-size: 28px;
+            font-weight: 800;
+            line-height: 1.2;
+        }
+
+        .admission-box {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 12px;
+            max-width: 500px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+
+        .admission-box h2 {
+            color: var(--secondary);
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .admission-box p {
+            color: var(--text-dark);
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .hero-footer {
+            position: relative;
+            z-index: 2;
+            background: var(--secondary);
+            padding: 15px 10%;
+            display: flex;
+            justify-content: space-between;
+            color: white;
+            font-size: 14px;
+        }
+
+        /* Right Side - Form */
+        .form-side {
+            flex: 1;
+            background: var(--white);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 80px 40px 40px 40px; /* Added more top padding */
+            position: relative;
+            overflow-y: auto;
+        }
+        .collgemera {
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .collgemera img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+        }
+        .form-container {
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .form-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .form-header img {
+            width: 120px;
+            margin-bottom: 20px;
+        }
+
+        .role-selection {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 25px;
+        }
+
+        .role-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 15px;
+        }
+
+        .role-item input {
+            cursor: pointer;
+            accent-color: var(--secondary);
+        }
+
+        .input-group {
+            margin-bottom: 25px;
+            position: relative;
+        }
+
+        .input-group label {
+            display: block;
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: var(--text-dark);
+        }
+
+        .input-group label span {
+            color: var(--accent);
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            font-size: 15px;
+            font-family: inherit;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        .input-group input:focus {
+            border-color: var(--primary);
+        }
+
+        .show-pass-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 30px;
+            font-size: 14px;
+            color: var(--text-light);
+        }
+
+        .show-pass-row input {
+            cursor: pointer;
+            accent-color: var(--secondary);
+        }
+
+        .btn-group {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .action-btns {
+            display: flex;
+            gap: 10px;
+        }
+
+        .btn {
+            padding: 12px;
+            border: none;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 15px;
+            cursor: pointer;
+            transition: opacity 0.2s;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            flex: 1;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+        }
+
+        .btn-login { background-color: var(--primary); }
+        .btn-forgot { background-color: var(--accent); }
+        .btn-otp { background-color: var(--secondary); }
+
+        .maintenance-box {
+            margin-top: 40px;
+            background-color: #ffe4e6;
+            border-radius: 6px;
+            padding: 15px;
+            text-align: center;
+            color: var(--accent);
+            font-size: 12px;
+            font-weight: 700;
+            line-height: 1.4;
+        }
+
+        .chrome-tip {
+            text-align: center;
+            font-size: 12px;
+            color: #888;
+            margin-top: 25px;
+        }
+
+        @media (max-width: 992px) {
+            .hero-side { display: none; }
+            .form-side { flex: 1; }
+        }
+
+        /* Toast styles */
+        .toast-box {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 9999;
+        }
+
+        .toast-msg {
+            padding: 12px 20px;
+            background: #333;
+            color: white;
+            border-radius: 6px;
+            margin-top: 10px;
+            font-size: 14px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            animation: slideIn 0.3s ease-out;
+        }
+
+        @keyframes slideIn {
+            from { transform: translateX(100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+
+        .spinner {
+            animation: rotate 1s linear infinite;
+        }
+        @keyframes rotate { to { transform: rotate(360deg); } }
+    </style>
+</head>
+
+<body>
+    <div class="login-wrapper">
+        <!-- Hero Side -->
+        <div class="hero-side">
+            <div class="collgemera"><img src="AKG_front.png" alt="akgcollege"></div>
+            <div class="hero-footer">
+                <div><i class="fas fa-phone"></i> +91 9880147004</div>
+                <div><i class="fas fa-envelope"></i> admissions@AKGonline.com</div>
+            </div>
+        </div>
+
+        <!-- Form Side -->
+        <div class="form-side">
+            <div class="form-container">
+                <div class="form-header">
+                    <img src="AKG_logo.png" alt="AKG Logo">
+                </div>
+
+                <form id="loginForm" onsubmit="handleLogin(event)">
+                    <div class="role-selection">
+                        <label class="role-item">
+                            <input type="radio" name="role" value="staff" onchange="toggleUserType('admin')">
+                            Role Staff
+                        </label>
+                        <label class="role-item">
+                            <input type="radio" name="role" value="student" checked onchange="toggleUserType('student')">
+                            Student
+                        </label>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Username <span>*</span></label>
+                        <input type="email" id="email" placeholder="Mobile No. / Email / Staff Code" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Password <span>*</span></label>
+                        <input type="password" id="password" placeholder="Password" required>
+                    </div>
+
+                    <div class="show-pass-row">
+                        <label style="display: flex; align-items:center; gap:8px; cursor:pointer;">
+                            <input type="checkbox" id="showPassCheckbox" onchange="togglePasswordVisibility()">
+                            Show Password
+                        </label>
+                    </div>
+
+                    <div class="input-group" id="adminCodeGroup" style="display: none;">
+                        <label>Admin Security Code <span>*</span></label>
+                        <input type="password" id="adminCode" placeholder="Enter security code">
+                    </div>
+
+                    <div class="btn-group">
+                        <button type="submit" class="btn btn-login" id="loginBtn">Login</button>
+                        <div class="action-btns">
+                            <button type="button" class="btn btn-forgot" onclick="forgotPassword(event)">Forgot Password</button>
+                        </div>
+                    </div>
+                </form>
+
+                <p class="chrome-tip">Please use Google Chrome for better experience</p>
+
+               
+            </div>
+        </div>
+    </div>
+
+    <div class="toast-box" id="toastContainer"></div>
+
+    <script src="api.js"></script>
+    <script type="module">
+        import { initializeApp } from "./local-data.js";
+        import {
+            getAuth, signInWithEmailAndPassword, sendPasswordResetEmail,
+            onAuthStateChanged, signOut
+        } from "./local-data.js";
+        import { getFirestore, doc, getDoc } from "./local-data.js";
+
+        const firebaseConfig = {}; // Local Python backend
+
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+        const db = getFirestore(app);
+
+        let userType = 'student';
+        const ADMIN_EMAILS = ['admin@AKG.edu', 'lokesh@AKG.edu'];
+
+        window.toggleUserType = (type) => {
+            userType = type;
+            const adminCodeGroup = document.getElementById('adminCodeGroup');
+            if (type === 'admin') {
+                adminCodeGroup.style.display = 'none';
+            } else {
+                adminCodeGroup.style.display = 'none';
+            }
+        };
+
+        window.togglePasswordVisibility = () => {
+            const passInput = document.getElementById('password');
+            const checkbox = document.getElementById('showPassCheckbox');
+            passInput.type = checkbox.checked ? 'text' : 'password';
+        };
+
+        window.handleLogin = async (e) => {
+            e.preventDefault();
+            const email = document.getElementById('email').value.trim();
+            const password = document.getElementById('password').value;
+            const adminCodeInput = document.getElementById('adminCode');
+            const adminCode = adminCodeInput ? adminCodeInput.value : '';
+            const btn = document.getElementById('loginBtn');
+
+
+
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin spinner"></i> Authenticating...';
+
+            try {
+                const cred = await signInWithEmailAndPassword(auth, email, password);
+                const userDoc = await getDoc(doc(db, 'students', cred.user.uid));
+                const userData = userDoc.exists() ? userDoc.data() : {};
+                const isAdmin = userData.role === 'admin';
+
+                if (userType === 'admin' && !isAdmin) {
+                    await signOut(auth);
+                    showToast('Access denied. Admin account required.', 'error');
+                    resetBtn();
+                    return;
+                }
+
+                if (userType === 'student' && isAdmin) {
+                    await signOut(auth);
+                    showToast('Admin detected. Please select Staff role to login.', 'error');
+                    resetBtn();
+                    return;
+                }
+                
+                showToast('Welcome back! Redirecting...', 'success');
+                setTimeout(() => {
+                    window.location.href = isAdmin ? 'admin.html' : 'dashboard.html';
+                }, 800);
+
+            } catch (err) {
+                console.error(err);
+                showToast(err.message || 'Login failed. Please try again.', 'error');
+                resetBtn();
+            }
+
+            function resetBtn() {
+                btn.disabled = false;
+                btn.innerHTML = 'Login';
+            }
+        };
+
+        window.forgotPassword = async (e) => {
+            e.preventDefault();
+            const email = document.getElementById('email').value.trim();
+            if (!email) { showToast('Please enter your email.', 'info'); return; }
+            try {
+                await sendPasswordResetEmail(auth, email);
+                showToast('Reset link sent to your email!', 'success');
+            } catch (err) {
+                showToast(err.message, 'error');
+            }
+        };
+
+        function showToast(msg, type = 'info') {
+            const container = document.getElementById('toastContainer');
+            const toast = document.createElement('div');
+            toast.className = 'toast-msg';
+            const icons = { success: 'check-circle', error: 'times-circle', info: 'info-circle' };
+            toast.innerHTML = `<i class="fas fa-${icons[type]}" style="color:${type === 'success' ? '#10b981' : (type === 'error' ? '#ef4444' : '#6c63ff')}"></i> ${msg}`;
+            container.appendChild(toast);
+            setTimeout(() => {
+                toast.style.opacity = '0';
+                toast.style.transform = 'translateX(20px)';
+                toast.style.transition = '0.3s';
+                setTimeout(() => toast.remove(), 300);
+            }, 3500);
+        }
+    </script>
+</body>
+
+</html>

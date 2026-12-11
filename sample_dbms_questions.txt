@@ -1,0 +1,139 @@
+Question: What is the primary purpose of a database management system (DBMS)?
+a) To compile application programs
+b) To store, organize, retrieve, and manage data
+c) To design computer hardware
+d) To route network packets
+Correct Answer: b)
+
+Question: In the relational model, what does a tuple represent?
+a) A row in a relation
+b) A column in a relation
+c) The name of a database
+d) A relationship between servers
+Correct Answer: a)
+
+Question: Which constraint uniquely identifies each row and does not allow NULL values?
+a) DEFAULT
+b) CHECK
+c) FOREIGN KEY
+d) PRIMARY KEY
+Correct Answer: d)
+
+Question: What is the main purpose of a foreign key?
+a) To encrypt a table
+b) To sort all rows automatically
+c) To enforce referential integrity between related tables
+d) To prevent all duplicate values in its column
+Correct Answer: c)
+
+Question: Which SQL statement retrieves all columns from a table named Students?
+a) SELECT * FROM Students;
+b) GET ALL Students;
+c) DISPLAY Students ALL;
+d) SELECT Students FROM *;
+Correct Answer: a)
+
+Question: Which SQL clause filters individual rows before grouping?
+a) ORDER BY
+b) HAVING
+c) GROUP BY
+d) WHERE
+Correct Answer: d)
+
+Question: Which SQL clause filters groups after GROUP BY?
+a) DISTINCT
+b) HAVING
+c) WHERE
+d) FROM
+Correct Answer: b)
+
+Question: Which expression counts all rows, including rows containing NULL values?
+a) COUNT(DISTINCT nullable_column)
+b) SUM(nullable_column)
+c) COUNT(*)
+d) COUNT(nullable_column)
+Correct Answer: c)
+
+Question: Which join returns only rows that satisfy the join condition in both tables?
+a) INNER JOIN
+b) LEFT OUTER JOIN
+c) FULL OUTER JOIN
+d) CROSS JOIN
+Correct Answer: a)
+
+Question: Which SQL condition correctly checks whether the Email column contains a NULL value?
+a) Email = NULL
+b) Email == NULL
+c) Email IN NULL
+d) Email IS NULL
+Correct Answer: d)
+
+Question: A relation is in first normal form (1NF) when which requirement is satisfied?
+a) Every non-key attribute depends on another non-key attribute
+b) Each attribute value is atomic for its domain, with no repeating groups
+c) Every determinant is a candidate key
+d) The relation has no foreign keys
+Correct Answer: b)
+
+Question: Which dependency must be removed from a 1NF relation to achieve second normal form (2NF)?
+a) Every functional dependency
+b) Every dependency on a primary key
+c) A partial dependency of a non-prime attribute on a candidate key
+d) Every foreign-key dependency
+Correct Answer: c)
+
+Question: Which condition defines Boyce-Codd normal form (BCNF)?
+a) Every determinant of a non-trivial functional dependency is a superkey
+b) Every table contains exactly one candidate key
+c) Every attribute contains only numeric values
+d) Every foreign key references the same table
+Correct Answer: a)
+
+Question: Which ACID property ensures that a transaction either completes entirely or has no effect?
+a) Isolation
+b) Consistency
+c) Durability
+d) Atomicity
+Correct Answer: d)
+
+Question: Which ACID property ensures that committed changes survive a system failure?
+a) Atomicity
+b) Durability
+c) Isolation
+d) Consistency
+Correct Answer: b)
+
+Question: What is a dirty read?
+a) Reading a row that has never been updated
+b) Reading the same committed value twice
+c) Reading data written by another transaction before it commits
+d) Reading data from a database backup
+Correct Answer: c)
+
+Question: What does serializability require of a concurrent transaction schedule?
+a) Its effect is equivalent to some serial execution of the same transactions
+b) Every transaction must run on a different server
+c) All transactions must contain the same SQL statements
+d) Transactions must never read shared data
+Correct Answer: a)
+
+Question: Which statement best describes a database index?
+a) It always reduces the storage required by a table
+b) It guarantees that every query will run faster
+c) It prevents all transaction deadlocks
+d) It can speed up data retrieval but adds storage and write-maintenance costs
+Correct Answer: d)
+
+Question: What is a deadlock in a database system?
+a) A transaction successfully commits its changes
+b) Two or more transactions wait for resources held by one another in a cycle
+c) An index is used to find a row
+d) A table contains no records
+Correct Answer: b)
+
+Question: Which recovery rule is required by write-ahead logging (WAL)?
+a) Modified data pages must be written before their associated log records
+b) Log records must be deleted before a transaction commits
+c) Relevant log records must reach stable storage before the corresponding modified data page is written
+d) Every transaction must disable logging before updating a row
+Correct Answer: c)

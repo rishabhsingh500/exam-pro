@@ -1,0 +1,139 @@
+Question: Which asymptotic notation expresses a tight bound on an algorithm's growth rate?
+a) O
+b) Omega
+c) Theta
+d) o
+Correct Answer: c)
+
+Question: What is the worst-case time complexity of binary search on a sorted array of n elements?
+a) Theta(log n)
+b) Theta(n)
+c) Theta(n log n)
+d) Theta(n^2)
+Correct Answer: a)
+
+Question: What is the asymptotic solution of T(n) = 2T(n/2) + n, assuming T(1) = Theta(1)?
+a) Theta(n)
+b) Theta(log n)
+c) Theta(n^2)
+d) Theta(n log n)
+Correct Answer: d)
+
+Question: Which algorithm follows the divide-and-conquer approach by sorting two halves and merging them?
+a) Insertion sort
+b) Merge sort
+c) Selection sort
+d) Breadth-first search
+Correct Answer: b)
+
+Question: What is the worst-case time complexity of standard quicksort when each partition places the pivot at one extreme?
+a) Theta(n)
+b) Theta(n log n)
+c) Theta(n^2)
+d) Theta(log n)
+Correct Answer: c)
+
+Question: What is the worst-case time complexity of building a binary heap from an unsorted array using bottom-up heap construction?
+a) Theta(n)
+b) Theta(n log n)
+c) Theta(n^2)
+d) Theta(log n)
+Correct Answer: a)
+
+Question: What is the worst-case lower bound on the number of comparisons required to sort n distinct elements using a comparison-based algorithm?
+a) Omega(1)
+b) Omega(log n)
+c) Omega(n)
+d) Omega(n log n)
+Correct Answer: d)
+
+Question: Which property is required for a greedy algorithm to be justified as optimal?
+a) Every subproblem must overlap with every other subproblem
+b) A locally optimal choice can be extended to a globally optimal solution
+c) Every possible solution must be enumerated
+d) The input must already be sorted in descending order
+Correct Answer: b)
+
+Question: In the unweighted activity-selection problem, which greedy choice produces a maximum-size set of mutually compatible activities?
+a) Choose the available activity with the earliest start time
+b) Choose the available activity with the longest duration
+c) Choose the compatible activity with the earliest finish time
+d) Choose the available activity with the latest finish time
+Correct Answer: c)
+
+Question: For the fractional knapsack problem, how should items with positive weights be selected greedily?
+a) In decreasing order of value-to-weight ratio
+b) In increasing order of value
+c) In decreasing order of weight
+d) In the order in which they appear in the input
+Correct Answer: a)
+
+Question: What is the main purpose of memoization in dynamic programming?
+a) To sort the input before recursion
+b) To replace all recursion with binary search
+c) To generate all permutations of the input
+d) To store subproblem results and avoid repeated computation
+Correct Answer: d)
+
+Question: In the standard dynamic programming solution to the 0/1 knapsack problem with n items and integer capacity W, what is the time complexity?
+a) Theta(n log W)
+b) Theta(nW)
+c) Theta(2^W)
+d) Theta(W log n)
+Correct Answer: b)
+
+Question: Given matrices A of size 10 x 30, B of size 30 x 5, and C of size 5 x 60, what is the minimum number of scalar multiplications needed to compute ABC?
+a) 27000
+b) 18000
+c) 4500
+d) 9000
+Correct Answer: c)
+
+Question: Which algorithm finds shortest paths from a source to all reachable vertices in an unweighted graph?
+a) Breadth-first search
+b) Depth-first search without additional shortest-path processing
+c) Kruskal's algorithm
+d) Prim's algorithm
+Correct Answer: a)
+
+Question: Which condition is sufficient for Dijkstra's standard shortest-path algorithm to work correctly?
+a) All edge weights must be equal to one
+b) The graph must be acyclic
+c) The graph must be complete
+d) All edge weights must be nonnegative
+Correct Answer: d)
+
+Question: Which shortest-path algorithm can detect a negative-weight cycle reachable from its source?
+a) Prim's algorithm
+b) Bellman-Ford algorithm
+c) Kruskal's algorithm
+d) Standard breadth-first search
+Correct Answer: b)
+
+Question: How does Kruskal's algorithm build a minimum spanning tree of a connected, undirected, weighted graph?
+a) By selecting edges in decreasing weight order regardless of cycles
+b) By always choosing an edge incident to a fixed source vertex
+c) By selecting edges in increasing weight order while avoiding cycles
+d) By selecting only edges that belong to a shortest path from a source
+Correct Answer: c)
+
+Question: A directed graph has a topological ordering if and only if which condition holds?
+a) It has no directed cycles
+b) It is strongly connected
+c) Every vertex has the same out-degree
+d) It contains exactly one directed cycle
+Correct Answer: a)
+
+Question: What does backtracking do when a partial solution cannot lead to a valid complete solution?
+a) It accepts the partial solution as optimal
+b) It restarts the entire algorithm with a sorted input
+c) It permanently removes all remaining choices from every branch
+d) It abandons that branch and tries another choice
+Correct Answer: d)
+
+Question: A decision problem is NP-complete when which two conditions hold?
+a) It is solvable in constant time and has no certificates
+b) It belongs to NP and every problem in NP can be reduced to it in polynomial time
+c) It belongs to P and cannot be reduced from any other problem
+d) It has exponential running time for every possible algorithm, as already proved
+Correct Answer: b)

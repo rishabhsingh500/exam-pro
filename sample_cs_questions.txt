@@ -1,0 +1,139 @@
+Question: Which component of a computer performs arithmetic and logical operations?
+a) ALU
+b) RAM
+c) Hard disk
+d) Network adapter
+Correct Answer: a)
+
+Question: Which type of memory normally loses its contents when power is switched off?
+a) ROM
+b) RAM
+c) SSD
+d) Flash memory
+Correct Answer: b)
+
+Question: What is the decimal equivalent of the binary number 1010?
+a) 8
+b) 12
+c) 10
+d) 14
+Correct Answer: c)
+
+Question: Which data structure follows the Last In, First Out principle?
+a) Queue
+b) Linked list
+c) Binary search tree
+d) Stack
+Correct Answer: d)
+
+Question: Which data structure follows the First In, First Out principle?
+a) Queue
+b) Stack
+c) Binary search tree
+d) Max heap
+Correct Answer: a)
+
+Question: What is the worst-case time complexity of binary search on a sorted array of n elements?
+a) O(n)
+b) O(log n)
+c) O(n^2)
+d) O(2^n)
+Correct Answer: b)
+
+Question: Which sorting algorithm has a worst-case time complexity of O(n log n)?
+a) Bubble sort
+b) Selection sort
+c) Merge sort
+d) Insertion sort
+Correct Answer: c)
+
+Question: What is the primary role of an operating system?
+a) Design website layouts
+b) Compile every program automatically
+c) Replace all application software
+d) Manage hardware resources and provide services to applications
+Correct Answer: d)
+
+Question: In an operating system, what is a process?
+a) A program in execution
+b) A file stored permanently on disk
+c) A physical memory chip
+d) A network cable
+Correct Answer: a)
+
+Question: Which SQL clause filters individual rows before grouping?
+a) ORDER BY
+b) WHERE
+c) HAVING
+d) GROUP BY
+Correct Answer: b)
+
+Question: What is the purpose of a primary key in a relational database table?
+a) Encrypt every column
+b) Sort rows automatically by date
+c) Uniquely identify each row
+d) Store only text values
+Correct Answer: c)
+
+Question: What does database normalization primarily aim to reduce?
+a) The number of authorized users
+b) The need for all queries
+c) The size of every individual field
+d) Redundancy and data modification anomalies
+Correct Answer: d)
+
+Question: Which protocol provides reliable, ordered delivery of a byte stream between applications?
+a) TCP
+b) UDP
+c) IP
+d) ARP
+Correct Answer: a)
+
+Question: What is the primary purpose of DNS?
+a) Encrypt network packets
+b) Resolve domain names to IP addresses
+c) Assign CPU time to processes
+d) Compress website images
+Correct Answer: b)
+
+Question: Which technology defines the structure and content of a web page?
+a) CSS
+b) SQL
+c) HTML
+d) SMTP
+Correct Answer: c)
+
+Question: Which object-oriented programming concept hides an object's internal state behind a controlled interface?
+a) Recursion
+b) Compilation
+c) Iteration
+d) Encapsulation
+Correct Answer: d)
+
+Question: What is recursion in programming?
+a) A function calling itself directly or indirectly
+b) Executing every instruction exactly once
+c) Converting source code into machine code
+d) Storing all variables on disk
+Correct Answer: a)
+
+Question: Which practice helps prevent SQL injection when handling user input?
+a) Concatenating user input directly into SQL statements
+b) Using parameterized queries
+c) Hiding the database file extension
+d) Increasing the length of table names
+Correct Answer: b)
+
+Question: Which version-control command records staged changes in the local Git repository?
+a) git clone
+b) git fetch
+c) git commit
+d) git status
+Correct Answer: c)
+
+Question: In supervised machine learning, what is normally included in the training data?
+a) Only unlabeled inputs
+b) Only randomly generated outputs
+c) No examples of the target task
+d) Inputs paired with known target outputs
+Correct Answer: d)

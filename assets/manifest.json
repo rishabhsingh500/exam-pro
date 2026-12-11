@@ -1,0 +1,204 @@
+{
+  "files": {
+    "assets/tfjs/tf.min.js": {
+      "sha256": "300dfae273d20b4046f46a06d735688f03675a807561e9bcb5f664eb2f3d2831",
+      "source": "https://registry.npmjs.org/@tensorflow/tfjs/-/tfjs-4.22.0.tgz",
+      "bytes": 1469843
+    },
+    "assets/coco/coco-ssd.min.js": {
+      "sha256": "8875b8c1bb57723990c9d6506226e0e51cd21b8b6943eb53201086096de52df5",
+      "source": "https://registry.npmjs.org/@tensorflow-models/coco-ssd/-/coco-ssd-2.2.3.tgz",
+      "bytes": 9299
+    },
+    "assets/devices/model.json": {
+      "sha256": "3770b2528339b1e3340cb74360e1e40401816b009779aeb8d0cce3a4353ea3a9",
+      "source": "https://storage.googleapis.com/tfjs-models/savedmodel/ssdlite_mobilenet_v2/model.json",
+      "bytes": 527315
+    },
+    "assets/devices/group1-shard1of5": {
+      "sha256": "0e7af0f713e98521252321f7f84892c31cefccccec3ac64c84e5065b75ed5646",
+      "source": "https://storage.googleapis.com/tfjs-models/savedmodel/ssdlite_mobilenet_v2/group1-shard1of5",
+      "bytes": 4194304
+    },
+    "assets/devices/group1-shard2of5": {
+      "sha256": "74cc6cfc2c4510c9cd81b8ad4cebf6f6a8f305119bb365ce0eb96276da38519a",
+      "source": "https://storage.googleapis.com/tfjs-models/savedmodel/ssdlite_mobilenet_v2/group1-shard2of5",
+      "bytes": 4194304
+    },
+    "assets/devices/group1-shard3of5": {
+      "sha256": "50383033f893eae136392a403e8f70ade5efd90867df5695c4ca5ac640e14f38",
+      "source": "https://storage.googleapis.com/tfjs-models/savedmodel/ssdlite_mobilenet_v2/group1-shard3of5",
+      "bytes": 4194304
+    },
+    "assets/devices/group1-shard4of5": {
+      "sha256": "d856dc534c780068bbf6c666ce1516df2c8433d87578aa31fcdf197de7058cc2",
+      "source": "https://storage.googleapis.com/tfjs-models/savedmodel/ssdlite_mobilenet_v2/group1-shard4of5",
+      "bytes": 4194304
+    },
+    "assets/devices/group1-shard5of5": {
+      "sha256": "3d356f1fb6dfca6af78c56db34d9326706d0196e303f9de6b04f236ca79ed309",
+      "source": "https://storage.googleapis.com/tfjs-models/savedmodel/ssdlite_mobilenet_v2/group1-shard5of5",
+      "bytes": 1257312
+    },
+    "assets/face_mesh/face_mesh.binarypb": {
+      "sha256": "139546bf05aebb33e2611b6b945f3a1629c316ca924e33cec1547c85ddef9f53",
+      "source": "https://registry.npmjs.org/@mediapipe/face_mesh/-/face_mesh-0.4.1633559619.tgz",
+      "bytes": 939
+    },
+    "assets/face_mesh/face_mesh_solution_packed_assets.data": {
+      "sha256": "dbe5905c582c0462cdaea17e7e6ecea92edaa8cccc515c5e2e7291f2cbb5fb99",
+      "source": "https://registry.npmjs.org/@mediapipe/face_mesh/-/face_mesh-0.4.1633559619.tgz",
+      "bytes": 3986256
+    },
+    "assets/face_mesh/face_mesh_solution_simd_wasm_bin.data": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "https://registry.npmjs.org/@mediapipe/face_mesh/-/face_mesh-0.4.1633559619.tgz",
+      "bytes": 0
+    },
+    "assets/face_mesh/face_mesh_solution_packed_assets_loader.js": {
+      "sha256": "e5de8685b299184813f7cec668e499023937ae521b70f60cd0fc4832930446e0",
+      "source": "https://registry.npmjs.org/@mediapipe/face_mesh/-/face_mesh-0.4.1633559619.tgz",
+      "bytes": 8928
+    },
+    "assets/face_mesh/face_mesh_solution_simd_wasm_bin.js": {
+      "sha256": "ca291877afb9c13308cf6be42f23cd39f1adf0036bb63ecad2ce16073bcf07c7",
+      "source": "https://registry.npmjs.org/@mediapipe/face_mesh/-/face_mesh-0.4.1633559619.tgz",
+      "bytes": 330166
+    },
+    "assets/face_mesh/face_mesh_solution_wasm_bin.js": {
+      "sha256": "0a532ae8450e7e5f2788cc92ad190210f721446d3fd9cb259fdda958e66102c1",
+      "source": "https://registry.npmjs.org/@mediapipe/face_mesh/-/face_mesh-0.4.1633559619.tgz",
+      "bytes": 330161
+    },
+    "assets/face_mesh/face_mesh.js": {
+      "sha256": "5db8555ac80ca2ad7366fbb3ea53c0d0959609fc9abb7b8be37a74ec1ac4ba9c",
+      "source": "https://registry.npmjs.org/@mediapipe/face_mesh/-/face_mesh-0.4.1633559619.tgz",
+      "bytes": 64913
+    },
+    "assets/face_mesh/face_mesh_solution_simd_wasm_bin.wasm": {
+      "sha256": "fb9e9cfe8b83a914e40eab2efd3b0d92a61f82a7c968589f223ab2a7e331d314",
+      "source": "https://registry.npmjs.org/@mediapipe/face_mesh/-/face_mesh-0.4.1633559619.tgz",
+      "bytes": 6161697
+    },
+    "assets/face_mesh/face_mesh_solution_wasm_bin.wasm": {
+      "sha256": "54522fa25c505bf094242f969b4e4919125eb0dadccb568f2af171bbd65865f9",
+      "source": "https://registry.npmjs.org/@mediapipe/face_mesh/-/face_mesh-0.4.1633559619.tgz",
+      "bytes": 6084312
+    },
+    "assets/camera/camera_utils.js": {
+      "sha256": "ee14cd241f693504a9ea55fa2f2ed3b24da1f7cf804926716069d0d232434d8e",
+      "source": "https://registry.npmjs.org/@mediapipe/camera_utils/-/camera_utils-0.3.1675466862.tgz",
+      "bytes": 7881
+    },
+    "assets/face_api/LICENSE": {
+      "sha256": "a75d0c9ddf275d6e25f1e449cc8f8dfa8dab7756cc0e8a360dfedc9c7784d0a5",
+      "source": "https://registry.npmjs.org/face-api.js/-/face-api.js-0.22.2.tgz",
+      "bytes": 1093
+    },
+    "assets/face_api/face-api.min.js": {
+      "sha256": "5d66ec95338d7fcc365ce15481b8599baf4b6e22c9a624b76d4ca821a669a659",
+      "source": "https://registry.npmjs.org/face-api.js/-/face-api.js-0.22.2.tgz",
+      "bytes": 663829
+    },
+    "assets/face_weights/ssd_mobilenetv1_model-weights_manifest.json": {
+      "sha256": "9b84918d1d8b2e988dc5d72c0d77e7cc0a3d433f2452516fcd88dca8051b552f",
+      "source": "https://raw.githubusercontent.com/justadudewhohacks/face-api.js/0.22.2/weights/ssd_mobilenetv1_model-weights_manifest.json",
+      "bytes": 26548
+    },
+    "assets/face_weights/ssd_mobilenetv1_model-shard1": {
+      "sha256": "6ff16f095b0371f24accb48aab82e595697baa821cf851167cbf9203d1d7ec9a",
+      "source": "https://raw.githubusercontent.com/justadudewhohacks/face-api.js/0.22.2/weights/ssd_mobilenetv1_model-shard1",
+      "bytes": 4194304
+    },
+    "assets/face_weights/ssd_mobilenetv1_model-shard2": {
+      "sha256": "2539847e627c8c4a561e999170735e6c527deecc6fdba2959fc5312fb1ea1de3",
+      "source": "https://raw.githubusercontent.com/justadudewhohacks/face-api.js/0.22.2/weights/ssd_mobilenetv1_model-shard2",
+      "bytes": 1422653
+    },
+    "assets/face_weights/face_landmark_68_model-weights_manifest.json": {
+      "sha256": "d30f6cc341009ea4f8223876959289b96576fc54a2615f92da9741ab9c5f0bbc",
+      "source": "https://raw.githubusercontent.com/justadudewhohacks/face-api.js/0.22.2/weights/face_landmark_68_model-weights_manifest.json",
+      "bytes": 7889
+    },
+    "assets/face_weights/face_landmark_68_model-shard1": {
+      "sha256": "4611ef65c87d836d03d684b30eec4d195d8b219fa1dd58fc58945831c6b9299b",
+      "source": "https://raw.githubusercontent.com/justadudewhohacks/face-api.js/0.22.2/weights/face_landmark_68_model-shard1",
+      "bytes": 356840
+    },
+    "assets/face_weights/face_recognition_model-weights_manifest.json": {
+      "sha256": "6619f4126f845c1f7857f39cbd79565f375734f46e0dd25d9602f8dc21cda9f5",
+      "source": "https://raw.githubusercontent.com/justadudewhohacks/face-api.js/0.22.2/weights/face_recognition_model-weights_manifest.json",
+      "bytes": 18303
+    },
+    "assets/face_weights/face_recognition_model-shard1": {
+      "sha256": "412566a2b8d814d84c60b8055ec5d3b3b2328ef7cd7853384e03ec3db7b053d8",
+      "source": "https://raw.githubusercontent.com/justadudewhohacks/face-api.js/0.22.2/weights/face_recognition_model-shard1",
+      "bytes": 4194304
+    },
+    "assets/face_weights/face_recognition_model-shard2": {
+      "sha256": "69350fdecd845c532e44dd8f7d0521c773505ef46b87cc34f46640a0cc334ecc",
+      "source": "https://raw.githubusercontent.com/justadudewhohacks/face-api.js/0.22.2/weights/face_recognition_model-shard2",
+      "bytes": 2249728
+    },
+    "assets/charts/chart.umd.js": {
+      "sha256": "e4cf4d144b222634f2e64ff707cd57b953f8de4b65b231cd5ac6bde114648e4d",
+      "source": "https://registry.npmjs.org/chart.js/-/chart.js-4.4.8.tgz",
+      "bytes": 206279
+    },
+    "assets/charts/LICENSE.md": {
+      "sha256": "41a84aa2caba645f966a18d9c2056b73e6d3a81d80bc0046bc0011a2634d4cce",
+      "source": "https://registry.npmjs.org/chart.js/-/chart.js-4.4.8.tgz",
+      "bytes": 1093
+    },
+    "assets/icons/all.min.css": {
+      "sha256": "0ba7b5de37ad2216d81591cdfc35515f7fdaba3996bc092fce4e520b78f2f3f5",
+      "source": "https://registry.npmjs.org/@fortawesome/fontawesome-free/-/fontawesome-free-6.4.0.tgz",
+      "bytes": 101825
+    },
+    "assets/icons/fa-brands-400.ttf": {
+      "sha256": "20c4a58bc9d1d69e935d06f1528923646a715be5e218665655cade8f5f1b8c00",
+      "source": "https://registry.npmjs.org/@fortawesome/fontawesome-free/-/fontawesome-free-6.4.0.tgz",
+      "bytes": 187208
+    },
+    "assets/icons/fa-regular-400.ttf": {
+      "sha256": "528d022dce6725f8a0811fd91d8e6513445c81ef33353a5c3234eab932551abf",
+      "source": "https://registry.npmjs.org/@fortawesome/fontawesome-free/-/fontawesome-free-6.4.0.tgz",
+      "bytes": 63952
+    },
+    "assets/icons/fa-solid-900.ttf": {
+      "sha256": "67a65763c7f80903d81603bbeb9049fc2bf28508479b83ed011fe24c71fa950a",
+      "source": "https://registry.npmjs.org/@fortawesome/fontawesome-free/-/fontawesome-free-6.4.0.tgz",
+      "bytes": 394628
+    },
+    "assets/icons/fa-v4compatibility.ttf": {
+      "sha256": "0515a423f828ce4e6accf92a2ea0b03d19d31cc86d9af0373291e1fd4db5f348",
+      "source": "https://registry.npmjs.org/@fortawesome/fontawesome-free/-/fontawesome-free-6.4.0.tgz",
+      "bytes": 10172
+    },
+    "assets/icons/LICENSE.txt": {
+      "sha256": "0aa8f86525273b2efa4f40f4272a188e187704252170e979dc06879adf68d43c",
+      "source": "https://registry.npmjs.org/@fortawesome/fontawesome-free/-/fontawesome-free-6.4.0.tgz",
+      "bytes": 7427
+    },
+    "assets/icons/fa-brands-400.woff2": {
+      "sha256": "748332090c4b8e20f95d0ff59f0be20fa9c889359d3b36d4b886d73376054207",
+      "source": "https://registry.npmjs.org/@fortawesome/fontawesome-free/-/fontawesome-free-6.4.0.tgz",
+      "bytes": 108020
+    },
+    "assets/icons/fa-regular-400.woff2": {
+      "sha256": "8e7e5ea1b15f62ab14dbd41768e8fbcd21cc859a4ea5da812457ee714299fb35",
+      "source": "https://registry.npmjs.org/@fortawesome/fontawesome-free/-/fontawesome-free-6.4.0.tgz",
+      "bytes": 24948
+    },
+    "assets/icons/fa-solid-900.woff2": {
+      "sha256": "7152a6933ee3d690ec2af3d09da9d701723d16aa3410a6d80f28ff8866f3b880",
+      "source": "https://registry.npmjs.org/@fortawesome/fontawesome-free/-/fontawesome-free-6.4.0.tgz",
+      "bytes": 150124
+    },
+    "assets/icons/fa-v4compatibility.woff2": {
+      "sha256": "694a17c3d9d6c05f8aac63c544615552a4b220e9a4de863d87341a6bcfc1bc8d",
+      "source": "https://registry.npmjs.org/@fortawesome/fontawesome-free/-/fontawesome-free-6.4.0.tgz",
+      "bytes": 4564
+    }
+  }
+}

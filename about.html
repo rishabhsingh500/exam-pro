@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | ExamPro AKG</title>
+    <link href="assets/icons/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="theme.css">
+    <style>
+        :root {
+            --primary: #4f46e5;
+            --primary-dark: #4338ca;
+            --secondary: #7c3aed;
+            --text-main: #ffffff;
+            --text-muted: #cbd5e1;
+            --bg-main: #0a0a1a;
+            --glass: rgba(255, 255, 255, 0.05);
+            --glass-border: rgba(255, 255, 255, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 18px 8%;
+            background: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--glass-border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 22px;
+            font-weight: 800;
+            color: #fff;
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--primary);
+        }
+
+        .btn-nav {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 9px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 60px 24px;
+        }
+
+        .hero-section {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .hero-section h1 {
+            font-size: 38px;
+            font-weight: 800;
+            margin-bottom: 16px;
+            background: linear-gradient(135deg, #fff, #a5b4fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-section p {
+            color: var(--text-muted);
+            font-size: 16px;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-bottom: 60px;
+        }
+
+        .card {
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            padding: 32px;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+        }
+
+        .card-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            background: rgba(79, 70, 229, 0.15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: var(--text-muted);
+            font-size: 14px;
+        }
+
+        .team-section {
+            margin-bottom: 60px;
+        }
+
+        .team-title {
+            text-align: center;
+            font-size: 28px;
+            font-weight: 800;
+            margin-bottom: 36px;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .team-card {
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: 14px;
+            padding: 24px;
+            text-align: center;
+        }
+
+        .team-avatar {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            font-weight: 700;
+            color: #fff;
+            margin: 0 auto 16px;
+        }
+
+        .team-card h4 {
+            font-size: 16px;
+            margin-bottom: 4px;
+        }
+
+        .team-card span {
+            font-size: 12px;
+            color: var(--primary);
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .team-card p {
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+
+        @media (max-width: 900px) {
+            .grid-3 { grid-template-columns: 1fr; }
+            .team-grid { grid-template-columns: 1fr 1fr; }
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <a href="index.html" class="logo">
+            <img src="AKG_logo.png" alt="AKG Logo" style="height: 50px; width: auto;">
+            ExamPro <span>AKGEC</span>
+        </a>
+        <div style="display: flex; gap: 16px; align-items: center;">
+            <a href="index.html" style="color:var(--text-muted); text-decoration:none; font-size:14px;">Home</a>
+            <a href="login.html" class="btn-nav">Login</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="hero-section">
+            <h1>AI-Driven Academic Integrity</h1>
+            <p>ExamPro AKG is an open-source, edge-native examination and proctoring framework developed at Ajay Kumar Garg Engineering College to counter electronic cheating and off-screen smartphone leaks.</p>
+        </div>
+
+        <div class="grid-3">
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-fingerprint"></i></div>
+                <h3>Forensic Watermarking</h3>
+                <p>Embeds imperceptible, session-unique digital watermarks into the exam canvas, allowing leaked photographs on social channels to be traced back to the leaking student.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-eye"></i></div>
+                <h3>Gaze & Head-Pose Engine</h3>
+                <p>Monitors 468 3D facial landmarks in real time via MediaPipe FaceMesh to solve the Perspective-n-Point problem and calculate 3D yaw, pitch, and roll with grace windowing.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon"><i class="fas fa-shield-alt"></i></div>
+                <h3>Face Biometrics & Anti-Spoof</h3>
+                <p>Extracts 128-dimensional Euclidean feature vectors and monitors physiological blink dynamics (EAR variance) to prevent impersonation and printed-photo spoofing.</p>
+            </div>
+        </div>
+
+        <div class="team-section">
+            <div class="team-title">Research & Development Team</div>
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-avatar">R</div>
+                    <h4>Rishabh Singh</h4>
+                    <span>Lead Developer & Researcher</span>
+                    <p>Department of CSE<br>AKGEC</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">K</div>
+                    <h4>Kartik Agrahari</h4>
+                    <span>Core Researcher</span>
+                    <p>Department of CSE<br>AKGEC</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">V</div>
+                    <h4>Vansh Kumar</h4>
+                    <span>System Researcher</span>
+                    <p>Department of IT<br>AKGEC</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">V</div>
+                    <h4>Vineet Raj</h4>
+                    <span>Data & Analytics Researcher</span>
+                    <p>Department of CSE<br>AKGEC</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

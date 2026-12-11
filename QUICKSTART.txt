@@ -1,0 +1,51 @@
+EXAMPRO COMPLETE PROJECT
+
+Includes frontend, Python backend, local browser AI models, a consistent snapshot
+of the current SQLite database, sample papers, final reports, research code and
+saved experiment results. The database retains existing accounts and exam data.
+
+START THE WEBSITE (Python 3.9 or newer)
+1. Extract this ZIP and open a terminal in the ExamPro_Complete folder.
+2. Run: python3 server.py
+   On Windows, use: py server.py
+3. Open: http://127.0.0.1:8000/login.html
+4. Keep the terminal open while using the website. Ctrl+C stops it.
+
+The core website backend uses the Python standard library. No separate database
+server is required. Browser monitoring libraries and weights are in assets/.
+Allow browser camera access when starting an exam.
+
+OPTIONAL RESEARCH ENVIRONMENT (macOS/Linux)
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python research_tests.py
+
+On Windows, the environment interpreter is .venv\Scripts\python.exe.
+The included macOS Start ExamPro.command launcher also requires this environment.
+
+ACCOUNTS
+Use the credentials of existing accounts in the included database.
+To create a new administrator interactively: python3 create_admin.py
+Use Role Staff when signing in as an administrator.
+
+PROJECT CONTENT
+*.html, *.css, *.js: frontend pages and monitoring modules.
+server.py: HTTP and REST backend.
+db.py, application_data.py, exam_policy.py: storage and application rules.
+exampro.db: current database snapshot.
+assets/: local inference libraries, weights, icons and licenses.
+sample_*_questions.txt: question papers ready for the admin text uploader.
+reports/: editable and PDF reports.
+research/, experiment_results/: collection templates and historical evidence.
+README.md: extended setup and API documentation.
+PACKAGE_MANIFEST.json: SHA-256 checksum of each packaged file.
+
+CURRENT WATERMARK SCOPE
+The exam displays visible ExamPro text. The removed admin forensic panel and old
+invisible/QR workflows are historical research material, not the active exam UI.
+A mobile app that recognises the watermark and closes its own camera is proposed;
+this archive does not contain an implemented Android app or APK.
+
+PACKAGING
+Machine-specific environments, caches, old backups and duplicate exports are omitted.
+Install optional dependencies using requirements.txt rather than copying a .venv.

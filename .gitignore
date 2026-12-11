@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.backups/
+exampro.db*
+.env
+dataset/
+students.json
+test_dataset_labels.csv
+experiment_results/
+node_modules/
+test-artifacts/

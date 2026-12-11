@@ -1,0 +1,139 @@
+Question: Which symbol starts a single-line comment in Python?
+a) #
+b) //
+c) /*
+d) --
+Correct Answer: a)
+
+Question: What is the result of 7 // 2 in Python 3?
+a) 3.5
+b) 3
+c) 4
+d) 1
+Correct Answer: b)
+
+Question: Which built-in type is an immutable sequence?
+a) list
+b) set
+c) tuple
+d) dict
+Correct Answer: c)
+
+Question: Which keyword defines a function in Python?
+a) function
+b) define
+c) func
+d) def
+Correct Answer: d)
+
+Question: What is the value of len("Python")?
+a) 6
+b) 5
+c) 7
+d) 8
+Correct Answer: a)
+
+Question: What is the value of [10, 20, 30][-1]?
+a) 10
+b) 30
+c) 20
+d) An IndexError is raised
+Correct Answer: b)
+
+Question: What is the result of list(range(1, 5))?
+a) [1, 2, 3, 4, 5]
+b) [0, 1, 2, 3, 4]
+c) [1, 2, 3, 4]
+d) [2, 3, 4, 5]
+Correct Answer: c)
+
+Question: Which list method adds one item to the end of a list?
+a) push()
+b) add()
+c) extend_one()
+d) append()
+Correct Answer: d)
+
+Question: Which operator compares two values for equality?
+a) ==
+b) =
+c) :=
+d) !=
+Correct Answer: a)
+
+Question: What is the result of bool([])?
+a) True
+b) False
+c) None
+d) A TypeError is raised
+Correct Answer: b)
+
+Question: What is the value of {"name": "Asha", "age": 20}["age"]?
+a) "age"
+b) "Asha"
+c) 20
+d) None
+Correct Answer: c)
+
+Question: What is the result of [x * 2 for x in range(3)]?
+a) [2, 4, 6]
+b) [0, 1, 2]
+c) [0, 2, 4, 6]
+d) [0, 2, 4]
+Correct Answer: d)
+
+Question: Which exception is raised by int("hello")?
+a) ValueError
+b) IndexError
+c) KeyError
+d) ZeroDivisionError
+Correct Answer: a)
+
+Question: Which statement handles a matching exception raised inside a try block?
+a) if
+b) except
+c) for
+d) with
+Correct Answer: b)
+
+Question: What does the break statement do inside a loop?
+a) Skip only the current iteration
+b) Restart the loop from the beginning
+c) Exit the nearest enclosing loop
+d) Exit every function in the program
+Correct Answer: c)
+
+Question: What does the continue statement do inside a loop?
+a) End the entire program
+b) Exit the nearest enclosing loop immediately
+c) Return a value from the enclosing function
+d) Skip the rest of the current iteration and proceed to the next iteration
+Correct Answer: d)
+
+Question: Which file mode opens an existing text file for reading without truncating it?
+a) "r"
+b) "w"
+c) "a"
+d) "x"
+Correct Answer: a)
+
+Question: What does a Python function return if execution reaches its end without a return statement?
+a) 0
+b) None
+c) False
+d) An empty string
+Correct Answer: b)
+
+Question: After executing a = [1, 2]; b = a; b.append(3), what is the value of a?
+a) [1, 2]
+b) [3]
+c) [1, 2, 3]
+d) None
+Correct Answer: c)
+
+Question: Which keyword introduces a class definition in Python?
+a) object
+b) struct
+c) type
+d) class
+Correct Answer: d)

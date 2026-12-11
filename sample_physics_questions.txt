@@ -1,0 +1,139 @@
+Question: What is the SI unit of force?
+a) Newton
+b) Joule
+c) Watt
+d) Pascal
+Correct Answer: a)
+
+Question: A body of mass 5 kg accelerates at 2 m/s^2. What is the net force acting on it?
+a) 2.5 N
+b) 10 N
+c) 7 N
+d) 25 N
+Correct Answer: b)
+
+Question: Which quantity is a vector?
+a) Speed
+b) Energy
+c) Displacement
+d) Temperature
+Correct Answer: c)
+
+Question: A car increases its velocity uniformly from 10 m/s to 30 m/s in 5 seconds. What is its acceleration?
+a) 2 m/s^2
+b) 5 m/s^2
+c) 8 m/s^2
+d) 4 m/s^2
+Correct Answer: d)
+
+Question: A constant force of 20 N moves an object 3 m in the direction of the force. How much work is done?
+a) 60 J
+b) 20 J
+c) 6 J
+d) 23 J
+Correct Answer: a)
+
+Question: What is the kinetic energy of a 2 kg object moving at 4 m/s?
+a) 8 J
+b) 16 J
+c) 32 J
+d) 4 J
+Correct Answer: b)
+
+Question: What is the momentum of a 3 kg object moving at 5 m/s?
+a) 8 kg m/s
+b) 2 kg m/s
+c) 15 kg m/s
+d) 25 kg m/s
+Correct Answer: c)
+
+Question: Near Earth's surface, what is the approximate acceleration of a freely falling object when air resistance is neglected?
+a) 3.0 m/s^2
+b) 6.7 m/s^2
+c) 12.0 m/s^2
+d) 9.8 m/s^2
+Correct Answer: d)
+
+Question: What is the approximate speed of light in a vacuum?
+a) 3.0 x 10^8 m/s
+b) 3.0 x 10^6 m/s
+c) 3.0 x 10^5 m/s
+d) 3.0 x 10^3 m/s
+Correct Answer: a)
+
+Question: A wave has a frequency of 50 Hz and a wavelength of 2 m. What is its speed?
+a) 25 m/s
+b) 100 m/s
+c) 50 m/s
+d) 200 m/s
+Correct Answer: b)
+
+Question: Which type of wave is sound in air?
+a) A transverse electromagnetic wave
+b) A transverse mechanical wave
+c) A longitudinal mechanical wave
+d) An electromagnetic wave that travels only in a vacuum
+Correct Answer: c)
+
+Question: A ray of light strikes a plane mirror at an angle of incidence of 30 degrees, measured from the normal. What is the angle of reflection?
+a) 60 degrees
+b) 90 degrees
+c) 15 degrees
+d) 30 degrees
+Correct Answer: d)
+
+Question: An ideal resistor has a resistance of 4 ohms and a potential difference of 12 V across it. What current flows through it?
+a) 3 A
+b) 48 A
+c) 8 A
+d) 0.33 A
+Correct Answer: a)
+
+Question: Two resistors of 2 ohms and 3 ohms are connected in series. What is their equivalent resistance?
+a) 1.2 ohms
+b) 5 ohms
+c) 6 ohms
+d) 1 ohm
+Correct Answer: b)
+
+Question: A device draws a current of 2 A from a 12 V supply. What electrical power does it consume?
+a) 6 W
+b) 14 W
+c) 24 W
+d) 48 W
+Correct Answer: c)
+
+Question: What is the SI unit of capacitance?
+a) Henry
+b) Tesla
+c) Coulomb
+d) Farad
+Correct Answer: d)
+
+Question: A charged particle moves parallel to a uniform magnetic field. What magnetic force acts on it?
+a) Zero
+b) The maximum possible magnetic force
+c) A force parallel to the magnetic field
+d) A force parallel to the particle's velocity
+Correct Answer: a)
+
+Question: An ideal gas is heated at constant volume. What happens to its pressure as its absolute temperature increases?
+a) Its pressure decreases inversely with temperature.
+b) Its pressure increases in direct proportion to temperature.
+c) Its pressure remains constant.
+d) Its pressure becomes zero.
+Correct Answer: b)
+
+Question: Which expression gives the energy of a photon, where h is Planck's constant and f is frequency?
+a) E = h/f
+b) E = f/h
+c) E = hf
+d) E = h + f
+Correct Answer: c)
+
+Question: A radioactive sample has a half-life of 10 hours. What fraction of its original undecayed nuclei remains after 20 hours?
+a) 1/2
+b) 3/4
+c) 1/8
+d) 1/4
+Correct Answer: d)
